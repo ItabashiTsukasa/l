@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>製品紹介ランディングページ</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #ffffff;
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            color: #2c3e50;
+        }
+        header h1 a {
+            text-decoration: none;
+            color: #2c3e50;
+        }
+        .hero {
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .hero p {
+            font-size: 1.2em;
+            margin-bottom: 30px;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: #e67e22;
+            color: #ffffff;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #d35400;
+        }
+        .features {
+            padding: 60px 20px;
+            background-color: #ecf0f1;
+            text-align: center;
+        }
+        .features h3 {
+            font-size: 2em;
+            color: #2c3e50;
+            margin-bottom: 40px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .feature-item {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        }
+        .feature-item h4 {
+            color: #3498db;
+            margin-bottom: 15px;
+        }
+        .call-to-action {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .call-to-action h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        .call-to-action p {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+        }
+        footer {
+            background-color: #333;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 0.9em;
+        }
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><a href="#">製品名</a></h1>
+            <nav>
+                <!-- ナビゲーションメニューがあればここに -->
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>あなたの問題を解決する、画期的な製品</h2>
+            <p>この製品は、あなたの日常をより豊かに、より効率的にします。今すぐ体験してください！</p>
+            <a href="#cta" class="cta-button">今すぐ始める</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h3>主な機能</h3>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h4>機能1</h4>
+                    <p>この機能は、特定の問題を効率的に解決し、時間と労力を節約します。</p>
+                </div>
+                <div class="feature-item">
+                    <h4>機能2</h4>
+                    <p>直感的な操作性で、誰でも簡単に使いこなすことができます。</p>
+                </div>
+                <div class="feature-item">
+                    <h4>機能3</h4>
+                    <p>高い信頼性とセキュリティで、安心してご利用いただけます。</p>
+                </div>
+                <div class="feature-item">
+                    <h4>機能4</h4>
+                    <p>あなたのニーズに合わせて柔軟にカスタマイズ可能です。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="call-to-action" id="cta">
+        <div class="container">
+            <h3>今すぐ製品を体験してみませんか？</h3>
+            <p>期間限定の特別オファーをお見逃しなく！</p>
+            <a href="#" class="cta-button">詳細を見る・購入する</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 製品名. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
